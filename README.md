@@ -11,21 +11,37 @@ The primary research objective was to achieve the theoretical maximum Shannon en
 The project directory is organized as follows:
 
 AML505/
+
 │
+
 ├── manuals_pdf/
+
 │   └── Add flight manuals (PDF files) here
+
 │
+
 ├── manuals_txt/
+
 │   └── Store generated .txt, .salt and .enc files here
+
 │
+
 ├── Output_Results_screenshots/
+
 │   └── Execution results and evaluation screenshots
+
 │
+
 ├── cipher_menu.py
+
 ├── eval_manuals.py
+
 ├── extract_manuals.py
+
 ├── results.json
+
 ├── self_improving_text_cipher.py
+
 └── syllabus_demo.py
 
 # 3. Input Instructions
