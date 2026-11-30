@@ -1,12 +1,12 @@
-AML505 – Self-Improving Text Cipher Research Project
+## AML505 – Self-Improving Text Cipher Research Project
 
-1. Project Overview
+#1. Project Overview
 
 This project implements a self-improving text encryption system designed to encrypt and decrypt aviation-related flight manuals. It focuses on secure file processing, entropy optimization, and encryption performance evaluation.
 
 The primary research objective was to achieve the theoretical maximum Shannon entropy of 8.00 bits per byte. The research successfully achieved this theoretical maximum, demonstrating maximum byte-level entropy in the evaluated encrypted output.
 
-2. Folder Structure
+# 2. Folder Structure
 
 The project directory is organized as follows:
 
@@ -28,7 +28,7 @@ AML505/
 ├── self_improving_text_cipher.py
 └── syllabus_demo.py
 
-3. Input Instructions
+# 3. Input Instructions
 
 manuals_pdf
 
@@ -43,7 +43,7 @@ manuals_txt
 - Encrypted ".enc" files and their corresponding ".salt" files should also be stored here.
 - Keep the associated salt files available because they are required for the corresponding decryption process.
 
-4. Execution
+# 4. Execution
 
 1. Place the required flight manuals inside "manuals_pdf".
 2. Run "extract_manuals.py" to extract text from the PDF manuals.
@@ -52,7 +52,7 @@ manuals_txt
 5. Use "syllabus_demo.py" for the demonstration workflow.
 6. Check "results.json" and "Output_Results_screenshots" for evaluation results and execution evidence.
 
-5. Research Objective and Achievement
+# 5. Research Objective and Achievement
 
 The central objective of this research is to achieve the theoretical maximum Shannon entropy of 8.00 bits per byte in encrypted output.
 
@@ -62,7 +62,7 @@ This represents the theoretical upper limit of byte-level Shannon entropy, where
 
 The research investigates self-improving encryption, encrypted data characteristics, and evaluation of the resulting output.
 
-6. Important Notes
+# 6. Important Notes
 
 - Always place original PDF flight manuals in "manuals_pdf".
 - Keep extracted text, encrypted files, and their corresponding salt files organized in "manuals_txt".
