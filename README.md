@@ -1,6 +1,6 @@
-## AML505 – Self-Improving Text Cipher Research Project
+# AML505 – Self-Improving Text Cipher Research Project
 
-#1. Project Overview
+# 1. Project Overview
 
 This project implements a self-improving text encryption system designed to encrypt and decrypt aviation-related flight manuals. It focuses on secure file processing, entropy optimization, and encryption performance evaluation.
 
